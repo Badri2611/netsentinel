@@ -1,0 +1,7 @@
+services:
+  netsentinel:
+    build: .
+    ports: ["8000:8000", "8501:8501"]
+    volumes: ["./data_store:/app/store"]
+    environment:
+      NETSENTINEL_DB: /app/store/netsentinel.db
